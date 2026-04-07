@@ -1,0 +1,31 @@
+# SpotLight — Requirements
+# Install: pip install -r requirements.txt
+
+# ── Core ML ───────────────────────────────────────────────────────
+bitsandbytes>=0.43.0
+transformers>=4.45.0
+accelerate>=0.30.0
+diffusers>=0.27.0
+torch>=2.2.0
+torchvision>=0.17.0
+
+# ── Vision ────────────────────────────────────────────────────────
+qwen-vl-utils
+rembg[gpu]
+opencv-python-headless>=4.9.0
+Pillow>=10.0.0
+
+# ── SAM2 (install separately — see note below) ────────────────────
+# git+https://github.com/facebookresearch/sam2.git
+
+# ── LangGraph ─────────────────────────────────────────────────────
+langgraph>=0.2.0
+langchain>=0.2.0
+langchain-core>=0.2.0
+
+# ── UI & Utilities ────────────────────────────────────────────────
+gradio>=4.40.0
+nest-asyncio>=1.6.0
+imageio>=2.34.0
+imageio-ffmpeg>=0.5.0
+huggingface-hub>=0.23.0

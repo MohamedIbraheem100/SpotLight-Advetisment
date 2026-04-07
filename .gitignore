@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+checkpoints/
+/kaggle/
+*.mp4
+*.avi
+*.mov
+frames/
+final_frames/
+sam2_frames/
+.env
+*.egg-info/
+dist/
+build/
